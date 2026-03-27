@@ -18,7 +18,7 @@ public class Book {
     private String id;
     private String title;
     private String author;
-    private Integer pageCount;
+    private Long pageCount;
 
     public Book(String id, String title, String author) {
         this.id = id;
